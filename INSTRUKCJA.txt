@@ -1,10 +1,13 @@
-VINTED PROFIT PRO — INSTRUKCJA WGRANIA
+VINTED PROFIT PRO 3 — INSTALACJA
 
-1. Zrób kopię danych w starej aplikacji przyciskiem „Backup JSON” (jeśli masz już dane).
-2. Otwórz https://github.com/ShadowLegendv2/vinted-profit
-3. Kliknij Add file → Upload files.
-4. Rozpakuj ZIP na Chromebooku i przeciągnij na GitHub zawartość folderu: index.html, manifest.webmanifest, sw.js oraz folder icons.
-5. Zatwierdź Commit changes.
-6. Otwórz https://shadowlegendv2.github.io/vinted-profit/ i odśwież stronę.
+1. Jeśli masz już dane w starej aplikacji, otwórz ją i pobierz Backup JSON.
+2. Pobierz i rozpakuj ZIP.
+3. Wejdź na https://github.com/ShadowLegendv2/vinted-profit
+4. Wybierz Add file → Upload files.
+5. Przeciągnij pliki index.html, manifest.webmanifest, sw.js oraz cały folder icons.
+6. Zatwierdź Commit changes.
+7. Otwórz https://shadowlegendv2.github.io/vinted-profit/ i odśwież stronę.
 
-Ważne: nie usuwaj repozytorium. Dane pozostają w pamięci przeglądarki. Backup JSON pozwala zachować produkty i zdjęcia. Nie ma automatycznego połączenia z kontem Vinted.
+Funkcje: dashboard, cele miesięczne, prognozowanie postępu celu, kalkulator ceny, ranking, analiza kategorii, wiek produktów, historia cen sprzedaży, wiele zdjęć, skaner kodów (jeśli przeglądarka wspiera BarcodeDetector), koszty działalności, CSV, backup JSON, raport do druku/zapisu PDF, tryb ciemny, powiadomienia.
+
+WAŻNE: Aplikacja zachowuje dotychczasowy klucz danych produktów. Mimo to przed aktualizacją zrób backup. Dane są lokalne w przeglądarce. Synchronizacja chmurowa i logowanie wymagają skonfigurowania zewnętrznego backendu (np. Supabase) i nie są aktywne w tym ZIP-ie. Aplikacja nie łączy się z kontem Vinted.
