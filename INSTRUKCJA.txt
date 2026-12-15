@@ -1,22 +1,10 @@
-VINTED PROFIT — PWA DLA CHROMEOS
+VINTED PROFIT PRO — INSTRUKCJA WGRANIA
 
-W paczce jest aplikacja gotowa do opublikowania jako PWA:
-- index.html — aplikacja
-- manifest.webmanifest — ustawienia instalacji
-- sw.js — pamięć podręczna/offline
-- icons/ — ikony aplikacji
+1. Zrób kopię danych w starej aplikacji przyciskiem „Backup JSON” (jeśli masz już dane).
+2. Otwórz https://github.com/ShadowLegendv2/vinted-profit
+3. Kliknij Add file → Upload files.
+4. Rozpakuj ZIP na Chromebooku i przeciągnij na GitHub zawartość folderu: index.html, manifest.webmanifest, sw.js oraz folder icons.
+5. Zatwierdź Commit changes.
+6. Otwórz https://shadowlegendv2.github.io/vinted-profit/ i odśwież stronę.
 
-WAŻNE:
-PWA wymaga bezpiecznego adresu HTTPS (albo localhost). Samo otwarcie index.html z folderu Pobrane pozwoli używać aplikacji w Chrome, ale nie umożliwi pełnej instalacji PWA ani działania service workera.
-
-JAK ZAINSTALOWAĆ NA CHROMEBOOKU:
-1. Opublikuj zawartość tego folderu na hostingu HTTPS, np. GitHub Pages.
-2. Otwórz otrzymany adres w Chrome na Chromebooku.
-3. Wybierz ikonę instalacji w pasku adresu lub menu Chrome > Zainstaluj aplikację.
-4. Po instalacji uruchamiaj Vinted Profit z launchera Chromebooka.
-
-DANE:
-Dane produktów są zapisywane lokalnie w profilu Chrome na danym urządzeniu. Regularnie używaj Eksportuj CSV i zachowuj kopię zapasową. Czyszczenie danych przeglądarki może usunąć lokalne wpisy.
-
-IMPORT:
-Import CSV wymaga nagłówków rozpoznawanych przez aplikację. Po imporcie sprawdź statusy, daty i kwoty.
+Ważne: nie usuwaj repozytorium. Dane pozostają w pamięci przeglądarki. Backup JSON pozwala zachować produkty i zdjęcia. Nie ma automatycznego połączenia z kontem Vinted.
