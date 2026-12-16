@@ -1,11 +1,21 @@
-VINTED PROFIT PRO 5
+VINTED PROFIT PRO 5.1
 
-1. Zrób backup obecnych danych w aplikacji (Backup -> Pobierz backup JSON).
-2. Wgraj zawartość tego folderu do repozytorium GitHub Pages, zastępując stare pliki.
-3. Otwórz aplikację i wejdź w Backup -> Import danych Vinted.
-4. Wybierz ZIP z kopią danych konta Vinted. Import analizuje lokalnie pliki JSON/CSV w archiwum.
-5. Sprawdź podgląd i kliknij Dodaj znalezione ogłoszenia do magazynu.
+Aktualizacja z PRO 5:
+1. W aplikacji PRO 5 pobierz najpierw backup JSON.
+2. Rozpakuj to archiwum.
+3. Wgraj wszystkie pliki z paczki do repozytorium GitHub, zastępując stare pliki.
+4. Odśwież GitHub Pages. Jeśli widzisz starą wersję, zamknij aplikację i odśwież stronę.
 
-WAŻNE: Struktura eksportu Vinted może się zmieniać. Importer rozpoznaje typowe pola; nie gwarantuje rozpoznania każdego eksportu. Jeśli nie znajdzie ogłoszeń, przekaż plik ZIP do analizy (możesz wcześniej usunąć dane wrażliwe).
+Import danych Vinted:
+1. Otwórz zakładkę Backup.
+2. W sekcji Import danych Vinted wybierz plik „vinted-import-z-twojego-archiwum.json”.
+3. Sprawdź podgląd, a następnie kliknij „Dodaj znalezione ogłoszenia do magazynu”.
 
-Data zakupu pozostaje pusta. Data wystawienia jest zapisywana osobno, jeśli występuje w eksporcie. Import nie prowadzi synchronizacji na żywo ani automatycznego monitorowania sprzedaży. Dane aplikacji pozostają lokalne w przeglądarce.
+Ważne:
+- Import dodaje pozycje jako „wystawiony”.
+- Data zakupu pozostaje pusta.
+- Data dodania z eksportu Vinted jest zachowana jako data wystawienia.
+- Cena wystawienia, opis i atrybuty są zachowane w notatce produktu / danych produktu.
+- Zdjęcia nie są kopiowane do magazynu; ich pliki są w oryginalnym archiwum.
+- Ponowny import tych samych danych rozpoznaje ID Vinted i aktualizuje istniejące pozycje.
+- Eksport „Ogłoszenia” nie oznacza sam z siebie, że każda pozycja jest nadal aktywna. Przed importem sprawdź podgląd.
