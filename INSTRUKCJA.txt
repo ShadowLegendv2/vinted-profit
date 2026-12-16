@@ -1,11 +1,11 @@
-VINTED PROFIT PRO 4
-1. Przed aktualizacją pobierz backup JSON ze starej aplikacji.
-2. Rozpakuj ZIP.
-3. Wejdź na https://github.com/ShadowLegendv2/vinted-profit
-4. Add file → Upload files.
-5. Wgraj index.html, manifest.webmanifest, sw.js i cały folder icons.
-6. Commit changes. Otwórz https://shadowlegendv2.github.io/vinted-profit/ i odśwież.
+VINTED PROFIT PRO 5
 
-Funkcje: dashboard, cele miesięczne, wykres, magazyn z lokalizacją, statusy, wiele zdjęć, ocena opłacalności zakupu, generator opisów, checklist, zadania, koszty, kalkulator cen, ranking kategorii, raport do PDF przez drukowanie, CSV, backup JSON, motyw ciemny.
+1. Zrób backup obecnych danych w aplikacji (Backup -> Pobierz backup JSON).
+2. Wgraj zawartość tego folderu do repozytorium GitHub Pages, zastępując stare pliki.
+3. Otwórz aplikację i wejdź w Backup -> Import danych Vinted.
+4. Wybierz ZIP z kopią danych konta Vinted. Import analizuje lokalnie pliki JSON/CSV w archiwum.
+5. Sprawdź podgląd i kliknij Dodaj znalezione ogłoszenia do magazynu.
 
-Dane lokalne w przeglądarce. Synchronizacja w chmurze, logowanie i integracja Vinted nie są aktywne — wymagają backendu i uprawnień. Przed aktualizacją wykonaj kopię.
+WAŻNE: Struktura eksportu Vinted może się zmieniać. Importer rozpoznaje typowe pola; nie gwarantuje rozpoznania każdego eksportu. Jeśli nie znajdzie ogłoszeń, przekaż plik ZIP do analizy (możesz wcześniej usunąć dane wrażliwe).
+
+Data zakupu pozostaje pusta. Data wystawienia jest zapisywana osobno, jeśli występuje w eksporcie. Import nie prowadzi synchronizacji na żywo ani automatycznego monitorowania sprzedaży. Dane aplikacji pozostają lokalne w przeglądarce.

@@ -1,8 +1,7 @@
 {
-  "name": "Vinted Profit PRO 4",
+  "name": "Vinted Profit PRO 5",
   "short_name": "Vinted Profit",
   "start_url": "./",
-  "scope": "./",
   "display": "standalone",
   "background_color": "#f3f5fa",
   "theme_color": "#172033",
