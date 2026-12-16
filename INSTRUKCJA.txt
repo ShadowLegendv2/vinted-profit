@@ -1,4 +1,4 @@
-VINTED PROFIT PRO 6
+VINTED PROFIT PRO 6.1
 
 Aktualizacja z PRO 5:
 1. W aplikacji PRO 5 pobierz najpierw backup JSON.
@@ -20,4 +20,6 @@ Ważne:
 - Ponowny import tych samych danych rozpoznaje ID Vinted i aktualizuje istniejące pozycje.
 - Eksport „Ogłoszenia” nie oznacza sam z siebie, że każda pozycja jest nadal aktywna. Przed importem sprawdź podgląd.
 
-PRO 6: osobna cena wystawienia, planowana cena po obniżce, koszty/prowizje, historia zmian ceny i dodatkowe statystyki sprzedaży. Dane nadal są lokalne w przeglądarce.
+PRO 6.1: osobna cena wystawienia, planowana cena po obniżce, koszty/prowizje, historia zmian ceny i dodatkowe statystyki sprzedaży. Dane nadal są lokalne w przeglądarce.
+
+PRO 6.1: automatyczna kompresja zdjęć, kompresja już zapisanych zdjęć, ponowna próba zapisu po odzyskaniu miejsca i przycisk odzyskiwania miejsca w zakładce Backup.
