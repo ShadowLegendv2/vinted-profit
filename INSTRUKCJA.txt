@@ -1,4 +1,4 @@
-VINTED PROFIT PRO 6.3
+VINTED PROFIT PRO 6.4
 
 Aktualizacja z PRO 5:
 1. W aplikacji PRO 5 pobierz najpierw backup JSON.
@@ -20,10 +20,12 @@ Ważne:
 - Ponowny import tych samych danych rozpoznaje ID Vinted i aktualizuje istniejące pozycje.
 - Eksport „Ogłoszenia” nie oznacza sam z siebie, że każda pozycja jest nadal aktywna. Przed importem sprawdź podgląd.
 
-PRO 6.3: osobna cena wystawienia, planowana cena po obniżce, koszty/prowizje, historia zmian ceny i dodatkowe statystyki sprzedaży. Dane nadal są lokalne w przeglądarce.
+PRO 6.4: osobna cena wystawienia, planowana cena po obniżce, koszty/prowizje, historia zmian ceny i dodatkowe statystyki sprzedaży. Dane nadal są lokalne w przeglądarce.
 
-PRO 6.3: automatyczna kompresja zdjęć, kompresja już zapisanych zdjęć, ponowna próba zapisu po odzyskaniu miejsca i przycisk odzyskiwania miejsca w zakładce Backup.
+PRO 6.4: automatyczna kompresja zdjęć, kompresja już zapisanych zdjęć, ponowna próba zapisu po odzyskaniu miejsca i przycisk odzyskiwania miejsca w zakładce Backup.
 
-PRO 6.3: dodano widoczny przycisk „Dodaj produkt”; edycja i usuwanie są dostępne przy każdym produkcie w tabeli. Usuwanie wymaga potwierdzenia.
+PRO 6.4: dodano widoczny przycisk „Dodaj produkt”; edycja i usuwanie są dostępne przy każdym produkcie w tabeli. Usuwanie wymaga potwierdzenia.
 
-PRO 6.3: zdjęcia produktów są przechowywane w IndexedDB zamiast w localStorage, co ogranicza problem z limitem pamięci. Przy pierwszym uruchomieniu aplikacja próbuje przenieść istniejące zdjęcia automatycznie. Nie czyść danych witryny podczas migracji.
+PRO 6.4: zdjęcia produktów są przechowywane w IndexedDB zamiast w localStorage, co ogranicza problem z limitem pamięci. Przy pierwszym uruchomieniu aplikacja próbuje przenieść istniejące zdjęcia automatycznie. Nie czyść danych witryny podczas migracji.
+
+PRO 6.4: zapis danych produktów jest wykonywany niezależnie od zapisu zdjęć. Błąd zapisu zdjęć nie pokazuje już komunikatu sugerującego utratę produktów, jeśli dane produktów zostały zapisane.
